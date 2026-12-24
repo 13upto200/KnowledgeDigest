@@ -9,7 +9,6 @@
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Version: 0.4.0](https://img.shields.io/badge/Version-0.4.0-informational.svg)](CHANGELOG.md)
 [![CI](https://github.com/file-bricks/knowledgedigest/actions/workflows/tests.yml/badge.svg)](https://github.com/file-bricks/knowledgedigest/actions/workflows/tests.yml)
-[![Tests: 219 passed](https://img.shields.io/badge/Tests-219%20passed-success.svg)](#16-testing-contract-verification)
 [![Search: SQLite FTS5](https://img.shields.io/badge/Search-SQLite%20FTS5%20BM25-green.svg)](#3-architecture)
 [![GUI: PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52.svg?logo=qt&logoColor=white)](#9-desktop-gui)
 [![Web: Stdlib](https://img.shields.io/badge/Web-Stdlib%20Zero--Dep-blue.svg)](#10-web-viewer)
@@ -173,11 +172,6 @@ Optional provider and synchronization workflows are not promised to be offline.
 ## 8. Scope & Search Intent
 
 KnowledgeDigest indexes local documents and searches them with FTS5. This path does not require a hosted database or LLM provider. Optional summarization and synchronization are separate workflows and may send data to configured external systems. Check the configured provider, endpoint, selected files, and synchronization targets before using them.
-
-### High-Intent Search Queries & Categorization
-- **Local-First Search**: portable document search, SQLite FTS5 full-text engine, BM25 snippet ranking, offline personal knowledge base.
-- **Desktop & Ingestion**: PySide6 desktop document indexer, sentence-bounded text chunking, local multi-format document parser (PDF, DOCX, Markdown, HTML, TXT).
-- **Privacy & Boundaries**: zero-egress document indexing, local SQLite database, optional LLM summarization (Anthropic Claude, Google GenAI Flash, Ollama).
 
 <a id="9-desktop-gui"></a><a id="sec-09"></a><a id="desktop-gui"></a>
 ## 9. Desktop GUI
