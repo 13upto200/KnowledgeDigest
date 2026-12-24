@@ -9,7 +9,6 @@
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Version: 0.4.0](https://img.shields.io/badge/Version-0.4.0-informational.svg)](CHANGELOG.md)
 [![CI: Tests](https://github.com/file-bricks/knowledgedigest/actions/workflows/tests.yml/badge.svg)](https://github.com/file-bricks/knowledgedigest/actions/workflows/tests.yml)
-[![Tests: 219 bestanden](https://img.shields.io/badge/Tests-219%20bestanden-success.svg)](#16-testing-contract-verification)
 [![Suche: SQLite FTS5](https://img.shields.io/badge/Suche-SQLite%20FTS5%20BM25-green.svg)](#3-architecture)
 [![GUI: PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52.svg?logo=qt&logoColor=white)](#9-desktop-gui)
 [![Web: Stdlib](https://img.shields.io/badge/Web-Stdlib%20Zero--Dep-blue.svg)](#10-web-viewer)
@@ -173,11 +172,6 @@ Für optionale Anbieter- oder Synchronisierungsabläufe wird kein Offline-Betrie
 ## 8. Umfang & Suchabsichten
 
 KnowledgeDigest indexiert lokale Dokumente und durchsucht sie mit FTS5. Dieser Pfad benötigt weder eine gehostete Datenbank noch einen LLM-Anbieter. Optionale Zusammenfassungen und Synchronisierung sind getrennte Abläufe und können Daten an konfigurierte externe Systeme senden. Prüfen Sie vor deren Nutzung Anbieter, Endpunkt, ausgewählte Dateien und Synchronisierungsziele.
-
-### Suchbegriffe & Themenkategorisierung
-- **Lokale Dokumentensuche**: portable Volltextsuche, SQLite FTS5 Engine, BM25 Snippet-Ranking, Offline-Wissensdatenbank.
-- **Desktop & Dokumentenaufnahme**: PySide6 Desktop-Dokumentenindexer, satzbezogenes Chunking, universelle Formatextraktion (PDF, DOCX, Markdown, HTML, TXT).
-- **Datenschutz & Grenzen**: Zero-Egress Dokumentenindexierung, rein lokale SQLite-Datei, optionale LLM-Zusammenfassungen (Anthropic Claude, Google GenAI Flash, Ollama).
 
 <a id="9-desktop-gui"></a><a id="sec-09"></a><a id="desktop-gui"></a>
 ## 9. Desktop-GUI
